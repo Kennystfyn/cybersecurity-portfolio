@@ -1,0 +1,2 @@
+projects/network-scans/nmap-scan-results.txt → Sample Nmap scan results – replace with your own outputs.
+

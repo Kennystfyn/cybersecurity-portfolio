@@ -1,0 +1,1 @@
+projects/network-scans/screenshot-placeholder.png → (just an empty file for now).

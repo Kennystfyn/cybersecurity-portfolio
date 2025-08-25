@@ -1,0 +1,3 @@
+projects/dashboards/healthcare-analysis-placeholder.xlsx (empty file for now).
+
+projects/dashboards/sales-dashboard-placeholder.pbix (empty file for now).

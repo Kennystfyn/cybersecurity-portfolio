@@ -1,0 +1,1 @@
+projects/network-scans/nikto-scan-report.txt → Sample Nikto scan report – replace with your own outputs.
